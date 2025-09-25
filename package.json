@@ -1,0 +1,38 @@
+{
+  "name": "discrete-math-backend",
+  "version": "1.0.0",
+  "description": "Backend API for Discrete Mathematics Learning Platform with Firestore integration",
+  "main": "src/server.js",
+  "directories": {
+    "doc": "docs",
+    "test": "tests"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "deploy": "vercel --prod",
+    "deploy:dev": "vercel"
+  },
+  "keywords": ["discrete-math", "education", "api", "firestore", "authentication"],
+  "author": "Discrete Math Learning Platform",
+  "license": "MIT",
+  "type": "commonjs",
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.2",
+    "express": "^5.1.0",
+    "express-rate-limit": "^8.1.0",
+    "express-validator": "^7.2.1",
+    "firebase-admin": "^13.5.0",
+    "helmet": "^8.1.0",
+    "jsonwebtoken": "^9.0.2"
+  },
+  "devDependencies": {
+    "jest": "^30.1.3",
+    "nodemon": "^3.1.10",
+    "supertest": "^7.1.4"
+  }
+}
